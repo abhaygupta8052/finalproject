@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" fill="none">
+  <rect width="200" height="150" rx="8" fill="#E3F2FD"/>
+  <text x="100" y="55" font-family="Arial" font-size="18" fill="#1565C0" text-anchor="middle">Pricing</text>
+  <text x="100" y="85" font-family="Arial" font-size="13" fill="#666" text-anchor="middle">Equity Chart</text>
+  <rect x="40" y="110" width="120" height="2" fill="#1565C0" opacity="0.3"/>
+  <circle cx="100" cy="111" r="4" fill="#1565C0"/>
+</svg>

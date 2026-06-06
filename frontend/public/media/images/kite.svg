@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" fill="none">
+  <rect width="200" height="150" rx="8" fill="#E8F0FE"/>
+  <text x="100" y="65" font-family="Arial" font-size="20" fill="#387ED1" text-anchor="middle">Kite</text>
+  <text x="100" y="95" font-family="Arial" font-size="12" fill="#666" text-anchor="middle">Trading Platform</text>
+</svg>

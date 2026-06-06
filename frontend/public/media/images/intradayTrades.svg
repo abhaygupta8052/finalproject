@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" fill="none">
+  <rect width="200" height="150" rx="8" fill="#E8F5E9"/>
+  <text x="100" y="55" font-family="Arial" font-size="18" fill="#2E7D32" text-anchor="middle">Intraday</text>
+  <text x="100" y="85" font-family="Arial" font-size="13" fill="#666" text-anchor="middle">Trades Chart</text>
+  <polyline points="40,110 80,95 120,100 160,80" stroke="#2E7D32" stroke-width="2" fill="none"/>
+</svg>

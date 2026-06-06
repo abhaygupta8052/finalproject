@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" rx="8" fill="#FFF3E0"/>
+  <text x="200" y="130" font-family="Arial" font-size="20" fill="#E65100" text-anchor="middle">Education</text>
+  <text x="200" y="170" font-family="Arial" font-size="14" fill="#666" text-anchor="middle">Varsity Learning</text>
+  <rect x="140" y="190" width="120" height="60" rx="4" fill="#FB8C00" opacity="0.3"/>
+</svg>
